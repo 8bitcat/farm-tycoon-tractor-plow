@@ -1,1 +1,6 @@
-{"version":"1.0.0","title":"","zip":"","sha256":""}
+{
+  "version": "1.0.1",
+  "title": "Bygg din egen gård, kör ihop med en vän och plöj snö i vinter",
+  "zip": "app-paket/farmtycoon-1.0.1.zip",
+  "sha256": "ef07aca1f603164e6164336748c3cef243f8090d41b01498b2787f54d228eb54"
+}
